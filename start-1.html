@@ -1,0 +1,79 @@
+<html>
+    <head>
+
+        <style type="text/css">
+            * {
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+            }
+            
+            span {
+                background-color: blue; 
+                color: white;
+                width: 100px;
+                margin: 50px;
+                border: 10px solid black;
+                padding: 10px;
+                display:  inline-block;
+            }
+            div.button {
+                color: White;
+                background-color: Purple;
+                text-align: center;
+                padding-top: 5px;
+                padding-bottom: 4px;
+                padding-left: 3px;
+                padding-right: 3px;
+                border: 2px solid black;
+                display: inline
+            }
+
+            span#bob {
+                background-color: blueviolet;
+            }
+            span.carl {
+                background-color: aquamarine;
+            }
+            span.carl#bob {
+                background-color: bisque;
+            }
+
+            span.carl#bob:hover {
+                background-color: chocolate;
+            }
+
+            p a {
+                background-color: coral;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="header" style="display: inline;background-color: red;color:white;">
+            header
+        </div>
+
+        <span class='carl' style="background-color: red; color: white;">
+            Span 1
+        </span>
+        <span id="bob" class="carl">
+            Span 2
+        </span>
+        
+        <a href="http://www.google.com">Lemming</a>
+        <p>
+            This is a paragraph
+
+            <span>
+                <a href="http://www.google.com">Google</a>
+            </span>
+        </p>
+        <div class="button">Click Me</div>
+        <style type="text/css">
+            div.button:hover{
+                background-color: white;
+                color: purple;
+            }
+        </style>
+    </body>
+</html>
